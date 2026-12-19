@@ -7,7 +7,7 @@
 <meta name="description" content="Dyego Travel tại Phan Thiết - Mũi Né, Lâm Đồng: đặt phòng khách sạn, khu nghỉ dưỡng, villa trên toàn quốc, vé máy bay và tour du lịch trọn gói. Tư vấn miễn phí.">
 <meta property="og:title" content="Dyego Travel | Kỳ nghỉ trọn vẹn bắt đầu từ đây">
 <meta property="og:description" content="Đặt phòng khách sạn, resort, villa toàn quốc, vé máy bay và tour trọn gói. Tư vấn miễn phí.">
-<meta property="og:image" content="images/hero.jpg">
+<meta property="og:image" content="images/banner.jpg">
 <meta name="theme-color" content="#0a5c96">
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +44,7 @@ header.solid{background:rgba(255,255,255,.97);box-shadow:0 2px 18px rgba(13,43,6
 .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
 .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;color:#fff}
 header.solid .logo{color:var(--ocean-dark)}
-.logo img{height:46px;width:auto}
+.logo img{height:56px;width:auto;background:#fff;border-radius:12px;padding:3px 6px}
 .logo .mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--aqua),var(--ocean));display:grid;place-items:center;color:#fff}
 .logo .mark svg{width:24px;height:24px}
 .logo.has-img .mark,.logo.has-img .txt{display:none}
@@ -66,6 +66,11 @@ header.solid .burger{color:var(--ink)}
 .hero .wrap{position:relative;z-index:1;padding:120px 0 140px}
 .hero h1{font-size:clamp(2.3rem,5.6vw,4.2rem);max-width:15ch;text-shadow:0 4px 24px rgba(0,0,0,.25)}
 .hero p{font-size:clamp(1.08rem,1.7vw,1.3rem);font-weight:700;max-width:40ch;margin:1.2rem 0 2.2rem;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+
+/* Banner */
+.banner{padding:10px 0 0}
+.banner img{width:100%;height:auto;border-radius:22px;box-shadow:var(--shadow)}
+@media (max-width:640px){.banner img{border-radius:14px}}
 
 /* Section */
 section{padding:96px 0}
@@ -206,6 +211,11 @@ footer nav a:hover{color:#fff}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
+
+<!-- BANNER -->
+<div class="banner">
+  <div class="wrap rv"><img src="images/banner.jpg" alt="Dyego Travel - Nghỉ dưỡng đẳng cấp, hành trình đáng nhớ" width="1734" height="907" loading="lazy"></div>
+</div>
 
 <!-- DỊCH VỤ -->
 <section id="dich-vu">
@@ -373,7 +383,7 @@ footer nav a:hover{color:#fff}
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a href="#trang-chu" class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 16c2 0 2-1.5 4-1.5S8 16 10 16s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 20c2 0 2-1.5 4-1.5S8 20 10 20s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><circle cx="16" cy="7" r="3"/></svg></span><span>Dyego Travel</span></a>
+      <a href="#trang-chu" class="logo"><img src="images/logo.png" alt="Dyego Travel" style="height:64px"><span class="mark" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 16c2 0 2-1.5 4-1.5S8 16 10 16s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 20c2 0 2-1.5 4-1.5S8 20 10 20s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><circle cx="16" cy="7" r="3"/></svg></span></a>
       <nav><a href="#dich-vu">Dịch vụ</a><a href="#resort">Resort 5 sao</a><a href="#vi-sao">Vì sao chọn chúng tôi</a><a href="#lien-he">Liên hệ</a></nav>
     </div>
     <div class="copy">© <span id="year"></span> Dyego Travel · Phan Thiết - Mũi Né, Lâm Đồng</div>

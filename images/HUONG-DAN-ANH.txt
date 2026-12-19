@@ -1,6 +1,7 @@
 Đặt ảnh vào thư mục này với đúng tên dưới đây (định dạng .jpg), website sẽ tự hiển thị:
 
 logo.png       Logo công ty (nền trong suốt, cao khoảng 100-200px)
+banner.jpg     Banner thương hiệu (đã có, hiện ngay dưới phần chào mừng)
 hero.jpg       Ảnh lớn phần chào mừng đầu trang (ngang, khoảng 1920x1080)
 resort-1.jpg   Resort Mũi Né, Phan Thiết
 resort-2.jpg   Resort Phú Quốc
